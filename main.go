@@ -14,10 +14,10 @@ var urls = []string{
 }
 
 const (
-	iterations = 100
+	iterations = 200
 )
 
-var concurrency = 10 + rand.Intn(10)
+var concurrency = 5 + rand.Intn(10)
 
 func request(client *http.Client, url string, wg *sync.WaitGroup) {
 	defer wg.Done()
@@ -45,7 +45,7 @@ func main() {
 	log.SetFlags(log.LstdFlags | log.Lmicroseconds)
 
 	client := &http.Client{
-		Timeout: 10 * time.Second,
+		Timeout: 500 * time.Second,
 	}
 
 	log.Printf("START iterations=%d concurrency=%d urls=%d", iterations, concurrency, len(urls))
