@@ -9,9 +9,9 @@ import (
 )
 
 var urls = []string{
-	"https://mishrashardendu22.is-a.dev",
-	"https://blogs.mishrashardendu22.is-a.dev",
-	"https://admin.mishrashardendu22.is-a.dev",
+	"https://mishrashardendu22.dev",
+	"https://blog.mishrashardendu22.dev",
+	"https://admin.mishrashardendu22.dev",
 	"https://treasure-hunt.mishrashardendu22.is-a.dev",
 	"https://pixel-art-8-bit.mishrashardendu22.is-a.dev",
 }
